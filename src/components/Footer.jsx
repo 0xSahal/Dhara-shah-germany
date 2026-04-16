@@ -21,8 +21,8 @@ const courseLinks = [
 export default function Footer() {
   return (
     <footer className="bg-primary text-white">
-      <div className="container-custom" style={{ paddingBlock: '100px' }}>
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+      <div className="container-custom" style={{ paddingTop: '60px', paddingBottom: '32px' }}>
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
           {/* Brand Column */}
           <div>
             <Link to="/" className="flex items-center gap-2 no-underline text-white mb-4">
