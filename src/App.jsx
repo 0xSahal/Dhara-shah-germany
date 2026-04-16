@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Routes, Route } from 'react-router-dom';
+import { Routes, Route, useLocation } from 'react-router-dom';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import WhatsAppButton from './components/WhatsAppButton';
@@ -18,12 +18,14 @@ import Contact from './pages/Contact';
 
 export default function App() {
   const [demoOpen, setDemoOpen] = useState(false);
+  const location = useLocation();
+  const mainPaddingTop = location.pathname === '/' ? '0px' : '96px';
 
   return (
     <>
       <ScrollToTop />
       <Navbar onOpenDemo={() => setDemoOpen(true)} />
-      <main style={{ paddingTop: '96px' }}>
+      <main style={{ paddingTop: mainPaddingTop }}>
         <Routes>
           <Route path="/" element={<Home onOpenDemo={() => setDemoOpen(true)} />} />
           <Route path="/about" element={<About />} />

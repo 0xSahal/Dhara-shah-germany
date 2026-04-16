@@ -35,14 +35,14 @@ export default function Navbar({ onOpenDemo }) {
           ? 'bg-primary/98 shadow-lg backdrop-blur-sm'
           : 'bg-primary'
           }`}
-        style={{ paddingBlock: scrolled ? '16px' : '32px' }}
+        style={{ paddingBlock: scrolled ? '14px' : '18px' }}
       >
-        <div className="container-custom flex items-center justify-between">
+        <div className="container-custom flex items-center justify-between gap-3">
           {/* Logo */}
-          <Link to="/" className="flex items-center gap-2 text-white no-underline" onClick={() => setIsOpen(false)}>
-            <span className="text-2xl">🇩🇪</span>
-            <div>
-              <span className="font-heading text-xl font-bold tracking-tight">Dhara Shah</span>
+          <Link to="/" className="flex min-w-0 flex-1 items-center gap-2 text-white no-underline" onClick={() => setIsOpen(false)}>
+            <span className="text-xl sm:text-2xl">🇩🇪</span>
+            <div className="min-w-0">
+              <span className="block truncate font-heading text-lg sm:text-xl font-bold tracking-tight">Dhara Shah</span>
               <span className="block text-xs text-secondary font-mono -mt-1">Learn German</span>
             </div>
           </Link>
@@ -75,7 +75,7 @@ export default function Navbar({ onOpenDemo }) {
 
           {/* Mobile Menu Button */}
           <button
-            className="lg:hidden text-white p-2 z-60"
+            className="lg:hidden shrink-0 text-white p-2 relative z-[60]"
             onClick={() => setIsOpen(!isOpen)}
             aria-label="Toggle menu"
           >

@@ -115,7 +115,7 @@ function AboutTeaser() {
     <section className="section-padding bg-bg-light">
       <div className="container-custom">
         <div className="grid lg:grid-cols-2 gap-16 items-center">
-          <div ref={leftRef} className="reveal-left relative">
+          <div ref={leftRef} className="reveal-left reveal-left-mobile-top relative">
             <div className="relative rounded-2xl overflow-hidden shadow-2xl">
               <img
                 src="/images/dhara-shah.png"
@@ -130,7 +130,7 @@ function AboutTeaser() {
             </div>
           </div>
 
-          <div ref={rightRef} className="reveal-right">
+          <div ref={rightRef} className="reveal-right reveal-right-mobile-bottom">
             <span className="german-accent text-sm tracking-widest uppercase">Ihre Deutschlehrerin</span>
             <h2 className="font-heading text-3xl md:text-4xl font-bold text-primary mt-2 mb-6">
               15 Years. One Passion. <span className="text-secondary">German.</span>
@@ -358,7 +358,10 @@ export default function Home({ onOpenDemo }) {
   return (
     <>
       {/* Hero */}
-      <section className="relative bg-primary grain-overlay overflow-hidden min-h-[90vh] flex items-center">
+      <section
+        className="relative bg-primary grain-overlay overflow-hidden min-h-[90vh] flex items-start"
+        style={{ paddingTop: '100px', paddingBottom: '80px' }}
+      >
         {/* Brandenburg Gate watermark */}
         <div className="absolute inset-0 opacity-[0.03] bg-no-repeat bg-center bg-contain pointer-events-none"
           style={{
@@ -368,7 +371,7 @@ export default function Home({ onOpenDemo }) {
 
         <HeroBadges />
 
-        <div className="container-custom relative z-10 py-20 lg:py-0">
+        <div className="container-custom relative z-10 pb-20">
           <div className="max-w-2xl">
             <h1 className="font-heading text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-white leading-[1.1] mb-6">
               <span className="hero-word">Speak</span>{' '}
